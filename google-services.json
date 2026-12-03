@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177937830818",
+    "project_id": "brclyps-d2371",
+    "storage_bucket": "brclyps-d2371.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177937830818:android:5ce1c14bb97cb2ef4958fb",
+        "android_client_info": {
+          "package_name": "com.brclyps.brclyps"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIrs9HNrwlARZb_QfXOQqdoy8I1QYk098"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
