@@ -1,4 +1,3 @@
-
 workflows:
   brclyps-android:
     name: BRClyps Android
@@ -9,18 +8,14 @@ workflows:
       flutter: stable
 
     scripts:
-      - name: Generate Android project
-        script: flutter create --platforms=android .
+      - name: Generate Android platform files
+        script: flutter create --platforms=android --org com.brclyps --project-name brclyps .
 
-      - name: Get dependencies
+      - name: Resolve Flutter packages
         script: flutter pub get
 
       - name: Build Android APK
         script: flutter build apk --release
 
-      - name: Build Android App Bundle
-        script: flutter build appbundle --release
-
     artifacts:
       - build/app/outputs/flutter-apk/*.apk
-      - build/app/outputs/bundle/release/*.aab
