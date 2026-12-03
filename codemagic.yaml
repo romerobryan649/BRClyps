@@ -11,6 +11,9 @@ workflows:
       - name: Generate Android platform files
         script: flutter create --platforms=android --org com.brclyps --project-name brclyps .
 
+      - name: Copy Firebase configuration
+        script: cp google-services.json android/app/google-services.json
+
       - name: Resolve Flutter packages
         script: flutter pub get
 
